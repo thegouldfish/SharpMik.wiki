@@ -1,3 +1,4 @@
-Welcome to the SharpMik wiki!
+#Using SharpMik#
 
+[[Quick Usage|quickuseage]]
 
