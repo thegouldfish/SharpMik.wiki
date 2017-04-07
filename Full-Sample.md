@@ -4,8 +4,8 @@ A full sample
 This sample will show the full set of steps to setting up a driver, trying to load a mod, checking for load errors then playing the mod if correct. Then finish off with unloading the mod once its finished playing.
 
 
+Using the MikMod Wrapper Class
 
-	// Using the MikMod Wrapper Class
 	public static void Main()
 	{
 		MikMod player;
@@ -43,7 +43,8 @@ This sample will show the full set of steps to setting up a driver, trying to lo
 	}
 
 
-	// Using the SharpMik static functions directly
+Using the SharpMik static functions directly
+
 	public static void Main()
 	{
 		ModDriver.LoadDriver<WavDriver>();
