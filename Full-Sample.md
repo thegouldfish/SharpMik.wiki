@@ -1,8 +1,3 @@
-
-
-    Follow (7)
-    Subscribe
-
 Documentation Go A full sample of setup, load, play, exit
 A full sample
 
