@@ -42,7 +42,7 @@ This sample will show the full set of steps to setting up a driver, trying to lo
 		player.Exit();
 	}
 
-	
+
 	// Using the SharpMik static functions directly
 	public static void Main()
 	{
