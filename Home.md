@@ -1,4 +1,4 @@
-#Using SharpMik#
+# Using SharpMik
 
 [[Quick Usage|quickuseage]]
 
@@ -12,7 +12,8 @@
 
 
 
-#Extending SharpMik#
+
+# Extending SharpMik
 
 [[Writing a driver|Writing a driver]]
 
