@@ -18,3 +18,6 @@
 [[Writing a driver|Writing a driver]]
 
 [[Writing a mod loader|Writing a mod loader]]
+
+# License
+[[License]]
